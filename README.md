@@ -21,5 +21,5 @@ A simple task management application created for the Vistula Team Project course
 
 ## Team collaboration
 
-- My Pull Request to my partner’s repository: to be added after merge
-- My partner’s Pull Request to this repository: to be added after merge
+- My Pull Request to my partner's repository: https://github.com/celebixalid0-collab/vistula-task-manager/pull/1
+- My partner's Pull Request to this repository: https://github.com/SoundwaveTheSuperior/vistula-task-manager/pull/1
